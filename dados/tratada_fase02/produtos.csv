@@ -1,0 +1,51 @@
+﻿id_produto,familia,produto,modalidade,publico,preco_referencia
+P037,Conectividade corporativa,Link dedicado 300 Mbps,Recorrente,PJ,1799.9
+P043,Conectividade corporativa,SD-WAN gerenciada,Recorrente,PJ,1899.9
+P005,Internet residencial,Fibra 1 Gbps,Recorrente,PF,189.9
+P004,Internet residencial,Fibra 800 Mbps,Recorrente,PF,149.9
+P021,Telefonia fixa,PABX virtual 50 ramais,Recorrente,PJ,999.9
+P014,Telefonia móvel,Móvel corporativo 10 linhas,Recorrente,PJ,399.9
+P013,Telefonia móvel,Móvel família,Recorrente,PF,219.9
+P035,Infraestrutura e cabeamento,Certificação de rede,Pontual,PJ,2190.0
+P010,Telefonia móvel,Controle 30 GB,Recorrente,PF,69.9
+P030,Infraestrutura e cabeamento,Instalação ponto adicional,Pontual,Ambos,149.9
+P022,TV e entretenimento,TV por assinatura essencial,Recorrente,PF,69.9
+P023,TV e entretenimento,TV por assinatura completa,Recorrente,PF,149.9
+P025,TV e entretenimento,IPTV premium,Recorrente,PF,109.9
+P034,Infraestrutura e cabeamento,Manutenção de rede empresarial,Pontual,PJ,1290.0
+P007,Internet residencial,Internet fixa 5G,Recorrente,PF,109.9
+P042,Conectividade corporativa,Interligação de filiais,Recorrente,PJ,2499.9
+P048,Soluções digitais,Monitoramento de rede,Recorrente,PJ,899.9
+P045,Soluções digitais,Backup nuvem pessoal,Recorrente,PF,29.9
+P027,TV e entretenimento,Streaming entretenimento,Recorrente,PF,39.9
+P047,Soluções digitais,Backup empresarial,Recorrente,PJ,499.9
+P044,Soluções digitais,Proteção digital familiar,Recorrente,PF,19.9
+P003,Internet residencial,Fibra 600 Mbps,Recorrente,PF,119.9
+P015,Telefonia móvel,Móvel corporativo 50 linhas,Recorrente,PJ,1599.9
+P012,Telefonia móvel,Pós-pago 100 GB,Recorrente,PF,159.9
+P038,Conectividade corporativa,Link dedicado 1 Gbps,Recorrente,PJ,5499.9
+P009,Telefonia móvel,Controle 15 GB,Recorrente,PF,49.9
+P028,TV e entretenimento,TV comercial hotelaria,Recorrente,PJ,799.9
+P031,Infraestrutura e cabeamento,Cabeamento estruturado 10 pontos,Pontual,PJ,2790.0
+P016,Telefonia fixa,Fixo residencial básico,Recorrente,PF,29.9
+P033,Infraestrutura e cabeamento,Implantação fibra empresarial,Pontual,PJ,5990.0
+P002,Internet residencial,Fibra 500 Mbps,Recorrente,PF,99.9
+P040,Conectividade corporativa,VPN corporativa,Recorrente,PJ,349.9
+P049,Soluções digitais,Segurança digital gerenciada,Recorrente,PJ,1499.9
+P019,Telefonia fixa,VoIP empresarial,Recorrente,PJ,129.9
+P050,Soluções digitais,Suporte empresarial premium,Recorrente,PJ,699.9
+P018,Telefonia fixa,VoIP residencial,Recorrente,PF,39.9
+P032,Infraestrutura e cabeamento,Cabeamento estruturado 30 pontos,Pontual,PJ,7490.0
+P036,Conectividade corporativa,Link dedicado 100 Mbps,Recorrente,PJ,899.9
+P001,Internet residencial,Fibra 300 Mbps,Recorrente,PF,79.9
+P006,Internet residencial,Banda larga cabo 200 Mbps,Recorrente,PF,89.9
+P020,Telefonia fixa,PABX virtual 10 ramais,Recorrente,PJ,349.9
+P046,Soluções digitais,Suporte residencial premium,Recorrente,PF,39.9
+P017,Telefonia fixa,Fixo residencial ilimitado,Recorrente,PF,49.9
+P026,TV e entretenimento,Pacote esportivo,Recorrente,PF,49.9
+P008,Telefonia móvel,Pré-pago mensal,Recorrente,PF,29.9
+P024,TV e entretenimento,IPTV básico,Recorrente,PF,59.9
+P041,Conectividade corporativa,IP fixo empresarial,Recorrente,PJ,109.9
+P029,Infraestrutura e cabeamento,Instalação fibra residencial,Pontual,PF,179.9
+P039,Conectividade corporativa,Link dedicado premium 2 Gbps,Recorrente,PJ,12990.0
+P011,Telefonia móvel,Pós-pago 50 GB,Recorrente,PF,99.9

@@ -1,0 +1,33 @@
+NEXUS TELECOM — RELATÓRIO ANALÍTICO
+Dados sintéticos | Janeiro de 2022 a dezembro de 2026
+
+CARTEIRA E CHURN
+Clientes ativos ao fim de 2026: 7420
+Novos clientes em 2026: 1700
+Saídas integrais em 2026: 536
+Taxa de churn de clientes da base inicial de 2026: 7.23%
+Cancelamentos de serviços em 2026: 1540
+Dos quais parciais: 395
+Taxa de churn de serviços da base inicial de 2026: 10.39%
+MRR perdida total em 2026: R$ 433.452,14
+Taxa bruta de churn de receita da base inicial de 2026: 8.29%
+
+MOTIVOS E COMPORTAMENTO
+Ano de maior churn de clientes: 2024 (14.47%).
+Categoria mais frequente de saída integral (2022–2026): Concorrência, 777 clientes.
+Categoria mais frequente de saída integral em 2026: Concorrência, 168 clientes.
+Família com maior churn de serviços da carteira inicial em 2026: TV e entretenimento (12.68%).
+
+RESULTADOS FINANCEIROS EM 2026
+Faturamento líquido: R$ 58.862.699,72
+Faturamento recorrente: R$ 58.289.783,18
+Faturamento pontual: R$ 572.916,54
+Valor recebido para as cobranças da competência: R$ 54.948.421,64
+Ticket anual por cliente faturado: R$ 7.441,55
+Família de maior faturamento: Conectividade corporativa (R$ 29.407.094,07).
+
+RECOMENDAÇÕES
+Investigar os motivos declarados, comparar taxas entre grupos e priorizar a retenção
+nos segmentos com maior exposição a perdas recorrentes. Avaliar em conjunto
+volume, taxa e valor financeiro; uma taxa alta em grupo pequeno pode ter impacto menor.
+Não interpretar associação estatística como causa. Os dados não representam empresa real.

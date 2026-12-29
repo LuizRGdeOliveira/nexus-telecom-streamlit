@@ -1,0 +1,32 @@
+# Ambientes virtuais locais
+.venv/
+venv/
+env/
+ENV/
+
+# Python: arquivos temporários
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Credenciais e configuração local
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Editor, SO e arquivos locais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.zip
+evidencias/
+RELATORIO_VALIDACAO.md

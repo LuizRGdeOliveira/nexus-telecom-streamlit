@@ -1,0 +1,6 @@
+﻿base_inicial,novos_clientes,saidas_integrais,base_final,saidas_da_base_inicial,churn_clientes_pct,contratos_recorrentes_iniciais,cancelamentos_servicos,cancelamentos_parciais,cancelamentos_da_base_inicial,churn_produtos_pct,mrr_inicial,mrr_perdida_total,mrr_perdida_base_inicial,churn_receita_pct,faturamento_liquido,faturamento_recorrente,faturamento_pontual,valor_recebido,segmento
+4574,1266,418,5422,351,7.6738,8053,1177,288,868,10.7786,757691.36,109545.59,81569.87,10.7656,10886591.73,10785612.85,100978.88,10166648.46,Residencial
+589,167,49,707,45,7.6401,1069,157,41,128,11.9738,100299.79,13358.7,10829.8,10.7974,1398382.1,1385364.09,13018.01,1312045.92,Autônomo
+769,193,48,914,38,4.9415,1362,135,39,94,6.9016,2317977.28,209933.44,161516.74,6.968,33444135.63,33124710.06,319425.57,31263289.81,Pequena empresa
+266,63,20,309,17,6.391,473,65,22,53,11.2051,809718.87,87126.84,76450.09,9.4416,10990074.15,10868257.07,121817.08,10242455.21,Média empresa
+58,11,1,68,1,1.7241,103,6,5,6,5.8252,160378.93,13487.57,13487.57,8.4098,2143516.11,2125839.11,17677.0,1963982.24,Grande empresa

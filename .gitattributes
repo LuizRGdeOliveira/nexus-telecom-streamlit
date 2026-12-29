@@ -1,0 +1,10 @@
+# Códigos e documentação de texto: LF para Windows e Linux.
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+# Preserve os CSVs homologados e as imagens sem alteração de bytes.
+*.csv -text
+*.png binary

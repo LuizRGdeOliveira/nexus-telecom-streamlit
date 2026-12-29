@@ -1,0 +1,6 @@
+﻿tabela,linhas_tratadas,chave,chaves_distintas,chaves_nulas,duplicatas_chave
+clientes,10000,id_cliente,10000,0,0
+produtos,50,id_produto,50,0,0
+contratos,25000,id_contrato,25000,0,0
+faturamento,486227,id_fatura,486227,0,0
+cancelamentos,6625,id_cancelamento,6625,0,0
